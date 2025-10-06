@@ -13,6 +13,3 @@
 
 ### Summary
 ![](https://github-readme-stats.vercel.app/api?username=smartloli&show_icons=true&theme=blue-green)
-
-### Page View
-![pv](https://profile-counter.glitch.me/smartloli/count.svg)
