@@ -1,15 +1,25 @@
-<p align="center"><a href="https://kafka-eagle.org/">Hello! I'm smartloli</a></p>
+## Hi, I'm smartloli 👋
 
+AI Systems Engineer & Open Source Creator.
 
-### Love life and enjoy programming
+Building intelligent systems at the intersection of AI agents,
+developer infrastructure, and distributed computing.
 
-- 💼 Open source technology practitioners and researchers
+### Engineering Focus
 
-- 📈 Built apache kafka monitor project [EFAK](https://github.com/smartloli/EFAK) on GitHub
+- **Agent Engineering** — Autonomous agents, multi-agent orchestration, MCP & A2A.
+- **Harness Engineering** — Context engineering, tool execution, evaluation & feedback loops.
+- **AI Infrastructure** — Distributed training, inference optimization & model serving.
+- **Distributed Systems** — Real-time streaming, observability & intelligent operations.
 
-- ❤️ I love writing Java, Python, Shell, and building fun experiments on type-level
+### Open Source
 
-- 💬 Ask me about anything [here](https://github.com/smartloli/smartloli/issues)
+Creator of [EFAK](https://github.com/smartloli/EFAK), an AI-powered monitoring and management platform for Apache Kafka.
 
-### Summary
-![](https://github-readme-stats.vercel.app/api?username=smartloli&show_icons=true&theme=blue-green)
+### Interests
+
+`AI Agents` `Agent Harness` `Agent Swarm` `LLMs` `MCP` `A2A`
+
+---
+
+[Website](https://www.kafka-eagle.org/) · [Blog](https://www.cnblogs.com/smartloli/) · [Connect](https://github.com/smartloli/smartloli/issues)
